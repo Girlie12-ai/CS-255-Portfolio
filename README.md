@@ -20,6 +20,3 @@ I started by reviewing the information from the DriverPass interview and identif
 
 When designing software, I would start by understanding the problem and gathering information from the client. I would identify the users, their responsibilities, and what the system needs to do. After that, I would organize the requirements and use diagrams to show how the different parts of the system connect and work together. In the future, I would continue using interviews, requirements documents, UML diagrams, and regular communication with the client. I think reviewing the design throughout the process is important because it can help catch problems before development gets too far.
 
-## AI Acknowledgment
-
-I used ChatGPT to help organize and revise parts of this reflection. I reviewed the content and made sure it represented my understanding of the DriverPass project.
